@@ -1,0 +1,219 @@
+<!doctype html>
+<html>
+
+<head>
+    <title>ferlopez.coach</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href='https://fonts.googleapis.com/css?family=Montserrat' rel='stylesheet'>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">    
+    <style>
+        body, html {
+            background: url(logo.png);
+			background-position: center center;
+			background-repeat: no-repeat;
+			background-attachment: fixed;
+			background-size: cover;
+            background-color: rgb(252, 236, 224);
+            font-family: "Montserrat";
+        }
+
+        .fa, .fa-brands {
+            padding: 20px;
+            text-decoration: none;
+        }
+
+        /* ── Testimonials marquee ── */
+        .testimonials-section {
+            padding: 48px 0 32px;
+            overflow: hidden;
+        }
+
+        .testimonials-section h2 {
+            text-align: center;
+            color: #0C5E8C;
+            font-style: italic;
+            margin-bottom: 32px;
+            font-size: 1.6rem;
+        }
+
+        .marquee-wrapper {
+            -webkit-mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+            mask-image: linear-gradient(to right, transparent 0%, black 8%, black 92%, transparent 100%);
+        }
+
+        .marquee-track {
+            display: flex;
+            gap: 24px;
+            width: max-content;
+            animation: marquee 28s linear infinite;
+        }
+
+        .marquee-track:hover {
+            animation-play-state: paused;
+        }
+
+        @keyframes marquee {
+            from { transform: translateX(0); }
+            to   { transform: translateX(-50%); }
+        }
+
+        .testimonial-card {
+            flex-shrink: 0;
+            width: 300px;
+            background: rgba(255, 255, 255, 0.82);
+            border: 2px solid rgba(12, 94, 140, 0.18);
+            border-radius: 18px;
+            padding: 28px 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            backdrop-filter: blur(4px);
+        }
+
+        .testimonial-card .quote-icon {
+            font-size: 1.6rem;
+            color: #0C5E8C;
+            line-height: 1;
+        }
+
+        .testimonial-card p {
+            color: #1a3a4a;
+            font-size: 0.85rem;
+            line-height: 1.6;
+            font-style: italic;
+            flex: 1;
+            margin: 0;
+        }
+
+        .testimonial-card .author {
+            border-top: 1px solid rgba(12, 94, 140, 0.15);
+            padding-top: 12px;
+        }
+
+        .testimonial-card .author strong {
+            display: block;
+            color: #0C5E8C;
+            font-size: 0.85rem;
+        }
+
+        .testimonial-card .author span {
+            color: #5a8fa8;
+            font-size: 0.75rem;
+        }
+    </style>
+</head>
+<body>
+    <script src="https://kit.fontawesome.com/1310060436.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous"></script>
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <h2>Lo que dicen mis clientes</h2>
+        <div class="marquee-wrapper">
+            <div class="marquee-track">
+
+                <!-- Card 1 -->
+                <div class="testimonial-card">
+                    <div class="quote-icon">&#10077;</div>
+                    <p>Fer me ayudó a encontrar mi propósito y salir de un momento muy oscuro. Su acompañamiento fue clave para dar el salto que tanto necesitaba.</p>
+                    <div class="author">
+                        <strong>María G.</strong>
+                        <span>Emprendedora</span>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="testimonial-card">
+                    <div class="quote-icon">&#10077;</div>
+                    <p>Gracias a las sesiones con Fer logré superar mis miedos y lanzar mi propio negocio. Su manera de escuchar y guiar es única.</p>
+                    <div class="author">
+                        <strong>Carlos R.</strong>
+                        <span>Consultor</span>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="testimonial-card">
+                    <div class="quote-icon">&#10077;</div>
+                    <p>Nunca imaginé lo mucho que podía cambiar mi perspectiva en tan poco tiempo. Fer tiene un don especial para ayudarte a ver lo que no ves.</p>
+                    <div class="author">
+                        <strong>Ana M.</strong>
+                        <span>Directora de Marketing</span>
+                    </div>
+                </div>
+
+                <!-- Card 4 (new) -->
+                <div class="testimonial-card">
+                    <div class="quote-icon">&#10077;</div>
+                    <p>El proceso con Fer fue transformador. Me ayudó a ordenar mis prioridades y a vivir más alineada con mis valores. Hoy me reconozco en cada decisión que tomo.</p>
+                    <div class="author">
+                        <strong>Sofía L.</strong>
+                        <span>Psicóloga</span>
+                    </div>
+                </div>
+
+                <!-- Card 5 (new) -->
+                <div class="testimonial-card">
+                    <div class="quote-icon">&#10077;</div>
+                    <p>Fer es una coach excepcional. Su energía y sus preguntas poderosas me llevaron a descubrir recursos que no sabía que tenía. Un antes y un después en mi vida.</p>
+                    <div class="author">
+                        <strong>Javier T.</strong>
+                        <span>Ingeniero</span>
+                    </div>
+                </div>
+
+                <!-- Duplicate set for seamless loop -->
+                <div class="testimonial-card">
+                    <div class="quote-icon">&#10077;</div>
+                    <p>Fer me ayudó a encontrar mi propósito y salir de un momento muy oscuro. Su acompañamiento fue clave para dar el salto que tanto necesitaba.</p>
+                    <div class="author">
+                        <strong>María G.</strong>
+                        <span>Emprendedora</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">&#10077;</div>
+                    <p>Gracias a las sesiones con Fer logré superar mis miedos y lanzar mi propio negocio. Su manera de escuchar y guiar es única.</p>
+                    <div class="author">
+                        <strong>Carlos R.</strong>
+                        <span>Consultor</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">&#10077;</div>
+                    <p>Nunca imaginé lo mucho que podía cambiar mi perspectiva en tan poco tiempo. Fer tiene un don especial para ayudarte a ver lo que no ves.</p>
+                    <div class="author">
+                        <strong>Ana M.</strong>
+                        <span>Directora de Marketing</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">&#10077;</div>
+                    <p>El proceso con Fer fue transformador. Me ayudó a ordenar mis prioridades y a vivir más alineada con mis valores. Hoy me reconozco en cada decisión que tomo.</p>
+                    <div class="author">
+                        <strong>Sofía L.</strong>
+                        <span>Psicóloga</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">&#10077;</div>
+                    <p>Fer es una coach excepcional. Su energía y sus preguntas poderosas me llevaron a descubrir recursos que no sabía que tenía. Un antes y un después en mi vida.</p>
+                    <div class="author">
+                        <strong>Javier T.</strong>
+                        <span>Ingeniero</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center fixed-bottom">
+        <h1 style="color: #0C5E8C; font-style: italic;">Te acompa&#241;o en tu vuelo</h1>
+        <a style="color: #0C5E8C;" class="fa fa-envelope" target="_blank" href="mailto:fer@ferlopez.coach"></a>
+        <a style="color: #0C5E8C;" class="fa fa-instagram" target="_blank" href="https://instagram.com/_u/ferlopez.lifecoach"></a>
+        <a style="color: #0C5E8C;" class="fa-brands fa-square-x-twitter" target="_blank" href="https://x.com/ferlopezcoach"></a>
+        <br />
+    </footer>
+</body>
+</html>
