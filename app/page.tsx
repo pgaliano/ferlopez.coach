@@ -14,6 +14,7 @@ import {
 } from "@/components/ui/dialog"
 import { MessageCircle, Instagram, Star, Heart, Target, Users, ArrowRight, CheckCircle } from "lucide-react"
 import Image from "next/image"
+import Testimonials from "@/components/Testimonials"
 
 export default function HomePage() {
   const [openModal, setOpenModal] = useState<string | null>(null)
@@ -217,20 +218,12 @@ export default function HomePage() {
                 className="absolute -bottom-4 -left-4 sm:-bottom-6 sm:-left-6 border border-border rounded-xl p-4 shadow-lg"
                 style={{ backgroundColor: "#bca093" }}
               >
-                <div className="flex items-center space-x-3">
+                <div className="flex items-center justify-center">
                   <div
                     className="w-12 h-12 rounded-full flex items-center justify-center"
                     style={{ backgroundColor: "#9fa292" }}
                   >
                     <Heart className="h-6 w-6" style={{ color: "#edebe7" }} />
-                  </div>
-                  <div>
-                    <p className="font-medium font-serif text-base" style={{ color: "#483c30" }}>
-                      Desde Málaga
-                    </p>
-                    <p className="text-sm font-serif" style={{ color: "#7d786d" }}>
-                      Para el Mundo
-                    </p>
                   </div>
                 </div>
               </div>
@@ -437,63 +430,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Testimonials Section */}
-      <section id="testimonials" className="py-12 sm:py-20 bg-muted/30">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center space-y-4 mb-12 sm:mb-16">
-            <h2 className="font-sans font-bold text-3xl sm:text-4xl lg:text-5xl text-foreground">
-              Testimonios de grandes procesos
-            </h2>
-            <p className="text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto font-serif">
-              Transformaciones reales de personas reales que dieron el salto para invertir en sí mismas.
-            </p>
-          </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-            {[
-              {
-                name: "Sofía M.",
-                role: "Ejecutiva de Marketing",
-                content:
-                  "Fernanda me ayudó a hacer la transición de un trabajo corporativo que odiaba a comenzar mi propio negocio de consultoría exitoso. Su orientación fue invaluable.",
-                rating: 5,
-              },
-              {
-                name: "Matías R.",
-                role: "Expatriado en Australia",
-                content:
-                  "Emigrar con mi familia a Australia fue abrumador hasta que encontré a Fernanda. Me ayudó a gestionar la incertidumbre, adaptarme a la nueva cultura y reconstruir mi identidad profesional. Ahora me siento en casa.",
-                rating: 5,
-              },
-              {
-                name: "Lucía K.",
-                role: "Profesional Creativa",
-                content:
-                  "Estuve atrapada en parálisis de análisis durante años. Fernanda me ayudó a romper eso y finalmente lanzar mi proyecto soñado.",
-                rating: 5,
-              },
-            ].map((testimonial, index) => (
-              <Card key={index} className="border-border">
-                <CardContent className="p-6">
-                  <div className="flex items-center space-x-1 mb-4">
-                    {[...Array(testimonial.rating)].map((_, i) => (
-                      <Star key={i} className="h-4 w-4 fill-primary text-primary" />
-                    ))}
-                  </div>
-                  <p className="text-base sm:text-lg text-muted-foreground leading-relaxed mb-4 font-serif">
-                    "{testimonial.content}"
-                  </p>
-                  <div>
-                    <p className="font-semibold text-card-foreground font-serif text-base sm:text-lg">
-                      {testimonial.name}
-                    </p>
-                    <p className="text-sm sm:text-base text-muted-foreground font-serif">{testimonial.role}</p>
-                  </div>
-                </CardContent>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </section>
+      <Testimonials />
 
       {/* Contact Section */}
       <section id="contact" className="py-12 sm:py-20">
